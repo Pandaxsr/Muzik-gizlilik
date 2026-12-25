@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muzik: Privacy</title>
+<link rel="alternate" hreflang="tr" href="index.html">
+<style>
+:root { color-scheme: light dark; --zemin: #fff; --yazi: #1d1d20; --soluk: #5b5b63; --cizgi: #e4e4e8; --kod: #f3f3f5; --kirmizi: #c41626; }
+@media (prefers-color-scheme: dark) { :root { --zemin: #161618; --yazi: #ececef; --soluk: #a5a5ae; --cizgi: #303036; --kod: #26262b; --kirmizi: #ff6b78; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--zemin); color: var(--yazi); font: 17px/1.65 system-ui, "Segoe UI", sans-serif; overflow-wrap: break-word; }
+header { border-top: 6px solid #e11d2e; border-bottom: 1px solid var(--cizgi); }
+header > div, main { max-width: 44rem; margin: 0 auto; padding: 1rem 1.25rem; }
+header > div { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: baseline; }
+header b { font-size: 1.25rem; margin-right: auto; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+article { padding: 1.5rem 0 2.5rem; }
+article + article { border-top: 1px solid var(--cizgi); }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 1rem; text-wrap: balance; }
+h2 { font-size: 1.25rem; line-height: 1.35; margin: 2.25rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+li::marker { color: var(--soluk); }
+a { color: var(--kirmizi); }
+code { background: var(--kod); border-radius: 4px; padding: .1em .35em; font-size: .9em; }
+</style>
+</head>
+<body>
+<header><div>
+<b>Muzik</b>
+<nav aria-label="Texts">
+<a href="#gizlilik">Privacy Policy</a>
+<a href="#kvkk">Privacy Notice (KVKK)</a>
+<a href="index.html" lang="tr" hreflang="tr">Türkçe</a>
+</nav>
+</div></header>
+<main>
+<article id="gizlilik">
+<h1>Privacy Policy</h1>
+<p>Muzik is a music bot for Micup. The same team may run other music bots with different names on the same software. This text applies to every bot that shows it with <code>/privacy</code>, and explains which information the bot uses, why, and when it is deleted.<br>
+Effective: 25 December 2026 • Version 6</p>
+<p><strong>In short</strong></p>
+<ul>
+<li>Nothing about you is written to a file or a database.</li>
+<li>The bot receives the content of your message only when you mention it, and does not keep it. It does not listen to anyone in voice channels and records nothing.</li>
+<li>Your information is not sold or used for advertising or profiling.</li>
+<li>Use <code>/my-data</code> to see and delete your information.</li>
+</ul>
+<h2 id="gizlilik-1">1. Information used</h2>
+<p>This is kept only in the bot's temporary memory. All of it is deleted when the bot shuts down. If a server has more than one of our bots, each keeps its information separately and does not pass it to the others.</p>
+<ul>
+<li><strong>Your user ID, name and avatar:</strong> Micup sends these with your commands and your voice channel status.</li>
+<li><strong>Your voice channel status:</strong> Which voice channel you are in. In servers where the bot is present, this arrives even if you never use a command. The bot uses it to know who may control the music, how many people a vote needs and when the channel is empty.</li>
+<li><strong>Your Micup language:</strong> When you use a command or press a button, Micup also sends the language you chose in the app. The bot uses it to choose the language of the reply and does not keep it linked to you. The language of whoever starts the music is held in memory for the server, to choose the player's language, without noting whose it is.</li>
+<li><strong>Songs you requested:</strong> Who requested each queued and previous song.</li>
+<li><strong>Your votes:</strong> Votes you cast, for example to skip a song.</li>
+<li><strong>Your search text:</strong> What you type into <code>/play</code> and <code>/search</code>. It is kept without noting who typed it.</li>
+<li><strong>Message notifications:</strong> Micup notifies the bot about messages written, edited and deleted in the channels it can see. A new message notification contains the author's ID, name and avatar, and the channel; if you did not mention the bot, the message content arrives empty. The bot only checks whether it was mentioned and discards the notification right away. If it was mentioned, it posts a message introducing itself in the channel.</li>
+</ul>
+<h2 id="gizlilik-2">2. Stored in files</h2>
+<p>Only server settings are written to files, never information about people.</p>
+<ul>
+<li>The server ID and the language chosen with <code>/language</code></li>
+<li>If 24/7 is on: the voice channel ID, the chosen radio and the text channel ID</li>
+</ul>
+<p>Each bot keeps its own records. The 24/7 record is deleted when 24/7 is turned off. The chosen language is kept while the bot is in the server. Both are deleted when the bot is removed from the server. If a file gets damaged, the backup made of it is deleted the first time the bot starts after 30 days.</p>
+<p><strong>Technical logs:</strong> These contain error codes, the name of a command that ended in an error, audio quality measurements, daily totals, and the name and time of each command used. Who used a command or in which server, user names, user IDs, search text and the songs played are not logged.</p>
+<p>When the bot is added to or removed from a server, <strong>the server's name</strong> is also logged. These logs are kept in closed channels of Muzik's support server on Micup, visible only to the team.</p>
+<h2 id="gizlilik-3">3. When is it deleted?</h2>
+<ul>
+<li><strong>Name, avatar and voice channel status:</strong> Within 10 minutes after you leave voice. If you requested a song, your name and avatar are deleted together with that song's record.</li>
+<li><strong>Song requests:</strong> When the music ends or is stopped. At most 25 previous songs are kept.</li>
+<li><strong>Message notifications:</strong> Right after checking for a mention</li>
+<li><strong>Votes:</strong> When the vote ends or the song changes</li>
+<li><strong>Search text:</strong> After 10 minutes</li>
+<li><strong>Server name and entries in the log channels:</strong> After 30 days, in a cleanup that runs once a day. If the bot is off at that time, they are deleted when it next starts.</li>
+<li><strong>The record that limits rapid commands:</strong> After 10 seconds at most</li>
+</ul>
+<h2 id="gizlilik-4">4. What is visible in the channel</h2>
+<p>The message for the current song shows who requested it. That message is deleted when the song changes, and the requester is removed from it when the music ends. If the bot shuts down unexpectedly, the last message may remain.</p>
+<p>Replies such as &quot;added to the queue&quot; stay in the channel, and Micup shows who used the command. The introduction the bot posts when you mention it also stays; it does not contain your name. The server's moderators can delete these messages.</p>
+<h2 id="gizlilik-5">5. Services that receive information</h2>
+<ul>
+<li><strong>Micup:</strong> All commands, replies and audio pass through Micup, which applies its own privacy policy: <a href="https://micup.gg/yasal/gizlilik">micup.gg/yasal/gizlilik</a></li>
+<li><strong>YouTube (Google):</strong> Receives the search text or video link, but not who you are or your IP address. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+<li><strong>Spotify:</strong> Only if Spotify support is on, receives the song or list ID in the Spotify link you typed, but not who you are.</li>
+<li><strong>Radio streams:</strong> See only the bot's own connection.</li>
+</ul>
+<p>How song images and links are opened depends on Micup and the site you visit. Do not type personal information into the search box; the text goes to YouTube exactly as written.</p>
+<h2 id="gizlilik-6">6. Your choices and rights</h2>
+<p><code>/my-data</code> shows what the bot you use it on holds about you in this server. If you press &quot;Delete my data&quot;, your ID is removed from the songs and votes in that bot. If the server has more than one of our bots, use the command on each of them.<br>
+Your rights under the Turkish Personal Data Protection Law and how to use them are in <code>/kvkk</code>.<br>
+Micup's rules set the minimum age for using Micup; the bot does not ask for or know your age.</p>
+<h2 id="gizlilik-7">7. Changes and contact</h2>
+<p>Before the bot starts using any new information, this text is updated with a new date and version.<br>
+Responsible: Kıvanç Yılmaz<br>
+Contact: pandalathspell@gmail.com</p>
+</article>
+<article id="kvkk">
+<h1>Privacy Notice (KVKK)</h1>
+<p>This notice informs Micup users in servers where the Muzik bot, or another music bot run by the same team on the same software, is present, as required by Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK). &quot;The bot&quot; means each bot that shows this notice with <code>/kvkk</code>; the data controller is the same for all of them. If the two versions differ, the Turkish text applies.<br>
+Updated: 25 December 2026 • Version 6</p>
+<h2 id="kvkk-1">1. Data controller</h2>
+<p>Kıvanç Yılmaz<br>
+Contact for requests: pandalathspell@gmail.com</p>
+<p>Micup is a separate data controller for the data it processes on its own platform.</p>
+<h2 id="kvkk-2">2. Data processed, purposes and legal grounds</h2>
+<p><strong>User ID, name, avatar, server permissions, Micup language and search text of the person using a command</strong><br>
+Purpose: To carry out the command, find and play the song, check permissions, and reply in that person's language.<br>
+Legal ground: Directly related to establishing or performing a contract (Art. 5/2-c). The service you request by using a command cannot be provided without this data.</p>
+<p><strong>ID of the person who requested a song</strong><br>
+Purpose: To show who requested it and let that person skip their own song without a vote.<br>
+Legal ground: Performance of a contract (Art. 5/2-c).</p>
+<p><strong>Voice channel status (ID, name, avatar and which channel)</strong><br>
+Purpose: To let only people in the same channel control the music, work out how many votes are needed and stop the music when the channel is empty.<br>
+Legal ground: Legitimate interests of the data controller, provided that your fundamental rights and freedoms are not harmed (Art. 5/2-f). The interest is that music works correctly for the people in the channel.</p>
+<p><strong>Votes and the temporary record that limits rapid commands</strong><br>
+Purpose: To count one vote per person and prevent excessive use of the bot.<br>
+Legal ground: Legitimate interests (Art. 5/2-f).</p>
+<p><strong>Message notifications (the author's ID, name, avatar and channel; the message content if you mention the bot)</strong><br>
+Purpose: To notice that the bot was mentioned and post its introduction and the link to add it. If you did not mention the bot, the content arrives empty.<br>
+Legal ground: Legitimate interests (Art. 5/2-f). The interest is that a bot that is mentioned can reply.</p>
+<p><strong>Name of a server the bot is added to or removed from (may be personal data if it contains a person's name)</strong><br>
+Purpose: To follow where the bot is used and notice faults and misuse.<br>
+Legal ground: Legitimate interests (Art. 5/2-f).</p>
+<p>No processing relies on explicit consent. No special categories of personal data are requested. Voice is not listened to or recorded. Message content is checked automatically, only when the bot is mentioned, to find the mention.</p>
+<h2 id="kvkk-3">3. Retention</h2>
+<p>Data other than the server name is kept only in temporary memory, is never written to a file and is deleted when the bot shuts down. Each bot keeps its data separately and does not pass it to the others. Periods:</p>
+<ul>
+<li>Name, avatar and voice channel status are deleted within 10 minutes after you leave voice.</li>
+<li>Song requests are deleted, together with the requester's ID, name and avatar, when the music ends or is stopped. This can take longer with a 24/7 radio; use <code>/my-data</code> to delete them right away.</li>
+<li>Message notifications are discarded right after checking for a mention.</li>
+<li>Your Micup language is dropped once the reply is sent. The language of whoever starts the music is held in memory for the server, without noting whose it is.</li>
+<li>Votes are deleted when the vote ends or the song changes.</li>
+<li>The server name is kept for 30 days in a closed log channel of the support server, then deleted in a cleanup that runs once a day, or when the bot next starts if it was off.</li>
+<li>Search text is kept for 10 minutes, and the command limit record for at most 10 seconds.</li>
+</ul>
+<h2 id="kvkk-4">4. Who receives data, and why?</h2>
+<ul>
+<li><strong>Micup:</strong> To show replies and the ID of the person who requested the current song, and to write the server name to a closed log channel visible only to the team. Micup's servers may be outside Türkiye.</li>
+<li><strong>YouTube (Google, outside Türkiye):</strong> The search text or video link, to find and play the song. Your user ID, name and IP address are not sent.</li>
+<li><strong>Spotify (outside Türkiye):</strong> Only if Spotify support is on, the song or list ID in the link. Your user ID is not sent.</li>
+<li><strong>Authorised public bodies:</strong> Only when the law requires it.</li>
+</ul>
+<p>The text you search for goes to YouTube exactly as written; do not include personal information. Data is not given or sold to anyone else.</p>
+<h2 id="kvkk-5">5. Collection method</h2>
+<p>Data is collected fully automatically through Micup's bot connection: when you use a command, press a button or menu, when your voice channel status changes in a server where the bot is present, or when a message is written, edited or deleted in a channel the bot can see. The server name arrives when the bot is added to or removed from a server.</p>
+<h2 id="kvkk-6">6. Your rights (KVKK Art. 11)</h2>
+<p>By applying to the data controller, you can:</p>
+<ul>
+<li>Learn whether your personal data is processed,</li>
+<li>Request information if it is,</li>
+<li>Learn the purpose of processing and whether the data is used for that purpose,</li>
+<li>Know who receives it inside or outside Türkiye,</li>
+<li>Request correction if it is incomplete or inaccurate,</li>
+<li>Request erasure or destruction under the conditions in KVKK Art. 7,</li>
+<li>Request that corrections and erasures be notified to those who received the data,</li>
+<li>Object to a result against you that comes solely from automated analysis,</li>
+<li>Claim compensation if you suffer damage from unlawful processing.</li>
+</ul>
+<h2 id="kvkk-7">7. How to apply</h2>
+<p><strong>To see and delete right away:</strong> <code>/my-data</code>. It shows and deletes only the data held in that server by the bot you use it on; if there is more than one of our bots, use it on each.<br>
+<strong>For other requests:</strong> Write to the address in section 1. Include your Micup user ID and your request so we can tell the data is yours. Your request covers all of our bots; do not send passwords or identity documents.</p>
+<p>Your request is answered as soon as possible and within 30 days at the latest, free of charge. If it involves an additional cost, the fee in the Board's tariff may be charged.</p>
+<p>If your request is rejected, the answer is insufficient or you receive no answer in time, you can complain to the Personal Data Protection Board within 30 days of learning the answer, and in any case within 60 days of your request: <a href="https://www.kvkk.gov.tr">kvkk.gov.tr</a></p>
+</article>
+</main>
+</body>
+</html>
