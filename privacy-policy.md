@@ -1,7 +1,7 @@
 # Privacy Policy
 
 Muzik is a music bot for Micup. The same team may run other music bots with different names on the same software. This text applies to every bot that shows it with `/privacy`, and explains which information the bot uses, why, and when it is deleted.  
-Effective: 25 December 2026 • Version 6
+Effective: 25 December 2026 • Version 7
 
 **In short**
 
@@ -31,7 +31,7 @@ Each bot keeps its own records. The 24/7 record is deleted when 24/7 is turned o
 
 **Technical logs:** These contain error codes, the name of a command that ended in an error, audio quality measurements, daily totals, and the name and time of each command used. Who used a command or in which server, user names, user IDs, search text and the songs played are not logged.
 
-When the bot is added to or removed from a server, **the server's name** is also logged. These logs are kept in closed channels of Muzik's support server on Micup, visible only to the team.
+When the bot is added to or removed from a server, **the server's name** is also logged. These logs are kept in closed channels of Muzik's support server on Micup, visible only to the team. Recent entries are also kept in the bot's temporary memory and shown to the team in an admin screen that opens only on the computer the bot runs on.
 
 ## 3. When is it deleted?
 - **Name, avatar and voice channel status:** Within 10 minutes after you leave voice. If you requested a song, your name and avatar are deleted together with that song's record.
@@ -40,6 +40,7 @@ When the bot is added to or removed from a server, **the server's name** is also
 - **Votes:** When the vote ends or the song changes
 - **Search text:** After 10 minutes
 - **Server name and entries in the log channels:** After 30 days, in a cleanup that runs once a day. If the bot is off at that time, they are deleted when it next starts.
+- **Entries in the admin screen:** When the bot shuts down. At most the last 300 entries of each kind are kept.
 - **The record that limits rapid commands:** After 10 seconds at most
 
 ## 4. What is visible in the channel

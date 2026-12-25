@@ -1,7 +1,7 @@
 # Privacy Notice (KVKK)
 
 This notice informs Micup users in servers where the Muzik bot, or another music bot run by the same team on the same software, is present, as required by Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK). "The bot" means each bot that shows this notice with `/kvkk`; the data controller is the same for all of them. If the two versions differ, the Turkish text applies.  
-Updated: 25 December 2026 • Version 6
+Updated: 25 December 2026 • Version 7
 
 ## 1. Data controller
 Kıvanç Yılmaz  
@@ -44,7 +44,7 @@ Data other than the server name is kept only in temporary memory, is never writt
 - Message notifications are discarded right after checking for a mention.
 - Your Micup language is dropped once the reply is sent. The language of whoever starts the music is held in memory for the server, without noting whose it is.
 - Votes are deleted when the vote ends or the song changes.
-- The server name is kept for 30 days in a closed log channel of the support server, then deleted in a cleanup that runs once a day, or when the bot next starts if it was off.
+- The server name is kept for 30 days in a closed log channel of the support server, then deleted in a cleanup that runs once a day, or when the bot next starts if it was off. The last 300 additions and removals are also kept in temporary memory for an admin screen that only the team can open, on the computer the bot runs on; they are deleted when the bot shuts down.
 - Search text is kept for 10 minutes, and the command limit record for at most 10 seconds.
 
 ## 4. Who receives data, and why?

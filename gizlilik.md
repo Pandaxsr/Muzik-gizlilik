@@ -1,7 +1,7 @@
 # Gizlilik Politikası
 
 Muzik, Micup için bir müzik botudur. Aynı ekip, aynı yazılımla başka adlı müzik botları da çalıştırabilir. Bu metin, `/gizlilik` komutuyla bunu gösteren her bot için geçerlidir ve botun hangi bilgileri neden kullandığını, ne zaman sildiğini anlatır.  
-Yürürlük: 25.12.2026 • Sürüm 6
+Yürürlük: 25.12.2026 • Sürüm 7
 
 **Kısaca**
 
@@ -31,7 +31,7 @@ Her bot kendi kaydını ayrı tutar. 7/24 kapatılınca kaydı silinir. Seçilen
 
 **Teknik kayıtlar (log):** Hata kodları, hatayla biten komutun adı, ses kalitesi ölçümleri, günlük toplam sayılar, kullanılan komutların adı ve zamanı yazılır. Komutu kimin ya da hangi sunucuda yazdığı, kullanıcı adı, kullanıcı kimliği, arama metni ve dinlenen şarkılar yazılmaz.
 
-Bot bir sunucuya eklenince ya da çıkarılınca **sunucunun adı** da yazılır. Bu kayıtlar, Muzik'in Micup'taki destek sunucusunda yalnız ekibin gördüğü kapalı kanallarda durur.
+Bot bir sunucuya eklenince ya da çıkarılınca **sunucunun adı** da yazılır. Bu kayıtlar, Muzik'in Micup'taki destek sunucusunda yalnız ekibin gördüğü kapalı kanallarda durur. Son kayıtlar botun geçici belleğinde de tutulur ve yalnız botun çalıştığı bilgisayarda açılan yönetim ekranında ekibe gösterilir.
 
 ## 3. Ne zaman silinir?
 - **Ad, avatar ve ses kanalı durumu:** Ses kanalından çıktıktan sonra en geç 10 dakikada. Şarkı istediysen adın ve avatarın o şarkının kaydıyla birlikte silinir.
@@ -40,6 +40,7 @@ Bot bir sunucuya eklenince ya da çıkarılınca **sunucunun adı** da yazılır
 - **Oylar:** Oylama bitince ya da şarkı değişince
 - **Arama metni:** 10 dakika sonra
 - **Sunucu adı ve log kanallarındaki kayıtlar:** 30 gün sonra, günde bir yapılan temizlikte. Bot o sırada kapalıysa ilk açılışında silinir.
+- **Yönetim ekranındaki kayıtlar:** Bot kapanınca. Her türden en çok son 300 kayıt tutulur.
 - **Art arda komut yazmayı sınırlayan kayıt:** En çok 10 saniye sonra
 
 ## 4. Kanalda görünenler

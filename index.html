@@ -40,7 +40,7 @@ code { background: var(--kod); border-radius: 4px; padding: .1em .35em; font-siz
 <article id="gizlilik">
 <h1>Gizlilik Politikası</h1>
 <p>Muzik, Micup için bir müzik botudur. Aynı ekip, aynı yazılımla başka adlı müzik botları da çalıştırabilir. Bu metin, <code>/gizlilik</code> komutuyla bunu gösteren her bot için geçerlidir ve botun hangi bilgileri neden kullandığını, ne zaman sildiğini anlatır.<br>
-Yürürlük: 25.12.2026 • Sürüm 6</p>
+Yürürlük: 25.12.2026 • Sürüm 7</p>
 <p><strong>Kısaca</strong></p>
 <ul>
 <li>Seninle ilgili hiçbir bilgi dosyaya ya da veritabanına yazılmaz.</li>
@@ -67,7 +67,7 @@ Yürürlük: 25.12.2026 • Sürüm 6</p>
 </ul>
 <p>Her bot kendi kaydını ayrı tutar. 7/24 kapatılınca kaydı silinir. Seçilen dil, bot sunucuda kaldıkça durur. Bot sunucudan çıkarılınca iki kayıt da silinir. Dosya bozulursa alınan yedek, 30 günü geçince botun ilk açılışında silinir.</p>
 <p><strong>Teknik kayıtlar (log):</strong> Hata kodları, hatayla biten komutun adı, ses kalitesi ölçümleri, günlük toplam sayılar, kullanılan komutların adı ve zamanı yazılır. Komutu kimin ya da hangi sunucuda yazdığı, kullanıcı adı, kullanıcı kimliği, arama metni ve dinlenen şarkılar yazılmaz.</p>
-<p>Bot bir sunucuya eklenince ya da çıkarılınca <strong>sunucunun adı</strong> da yazılır. Bu kayıtlar, Muzik'in Micup'taki destek sunucusunda yalnız ekibin gördüğü kapalı kanallarda durur.</p>
+<p>Bot bir sunucuya eklenince ya da çıkarılınca <strong>sunucunun adı</strong> da yazılır. Bu kayıtlar, Muzik'in Micup'taki destek sunucusunda yalnız ekibin gördüğü kapalı kanallarda durur. Son kayıtlar botun geçici belleğinde de tutulur ve yalnız botun çalıştığı bilgisayarda açılan yönetim ekranında ekibe gösterilir.</p>
 <h2 id="gizlilik-3">3. Ne zaman silinir?</h2>
 <ul>
 <li><strong>Ad, avatar ve ses kanalı durumu:</strong> Ses kanalından çıktıktan sonra en geç 10 dakikada. Şarkı istediysen adın ve avatarın o şarkının kaydıyla birlikte silinir.</li>
@@ -76,6 +76,7 @@ Yürürlük: 25.12.2026 • Sürüm 6</p>
 <li><strong>Oylar:</strong> Oylama bitince ya da şarkı değişince</li>
 <li><strong>Arama metni:</strong> 10 dakika sonra</li>
 <li><strong>Sunucu adı ve log kanallarındaki kayıtlar:</strong> 30 gün sonra, günde bir yapılan temizlikte. Bot o sırada kapalıysa ilk açılışında silinir.</li>
+<li><strong>Yönetim ekranındaki kayıtlar:</strong> Bot kapanınca. Her türden en çok son 300 kayıt tutulur.</li>
 <li><strong>Art arda komut yazmayı sınırlayan kayıt:</strong> En çok 10 saniye sonra</li>
 </ul>
 <h2 id="gizlilik-4">4. Kanalda görünenler</h2>
@@ -101,7 +102,7 @@ Sorumlu: Kıvanç Yılmaz<br>
 <article id="kvkk">
 <h1>KVKK Aydınlatma Metni</h1>
 <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi gereği, Muzik botunun ve aynı ekibin aynı yazılımla çalıştırdığı diğer müzik botlarının bulunduğu sunuculardaki Micup kullanıcılarını bilgilendirmek için hazırlanmıştır. Metinde &quot;bot&quot;, bu metni <code>/kvkk</code> komutuyla gösteren botların her biridir; hepsinin veri sorumlusu aynıdır.<br>
-Güncelleme: 25.12.2026 • Sürüm 6</p>
+Güncelleme: 25.12.2026 • Sürüm 7</p>
 <h2 id="kvkk-1">1. Veri sorumlusu</h2>
 <p>Kıvanç Yılmaz<br>
 Başvuru adresi: pandalathspell@gmail.com</p>
@@ -134,7 +135,7 @@ Hukuki sebep: Meşru menfaat (m. 5/2-f).</p>
 <li>Mesaj bildirimleri, etikete bakıldıktan hemen sonra atılır.</li>
 <li>Micup'ta seçtiğin dil, yanıt verilince bırakılır. Müziği başlatanın dili, kimin olduğu yazılmadan sunucu adına bellekte durur.</li>
 <li>Oylar, oylama bitince ya da şarkı değişince silinir.</li>
-<li>Sunucu adı, destek sunucusundaki kapalı log kanalında 30 gün tutulur; ardından günde bir yapılan temizlikte, bot kapalıysa ilk açılışında silinir.</li>
+<li>Sunucu adı, destek sunucusundaki kapalı log kanalında 30 gün tutulur; ardından günde bir yapılan temizlikte, bot kapalıysa ilk açılışında silinir. Son 300 ekleme ve çıkarma, yalnız ekibin botun çalıştığı bilgisayarda açabildiği yönetim ekranı için geçici bellekte de durur ve bot kapanınca silinir.</li>
 <li>Arama metni 10 dakika, komut sınırı kaydı en çok 10 saniye tutulur.</li>
 </ul>
 <h2 id="kvkk-4">4. Kimlere, ne için aktarılır?</h2>

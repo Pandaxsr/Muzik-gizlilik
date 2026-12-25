@@ -1,7 +1,7 @@
 # KVKK Aydınlatma Metni
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi gereği, Muzik botunun ve aynı ekibin aynı yazılımla çalıştırdığı diğer müzik botlarının bulunduğu sunuculardaki Micup kullanıcılarını bilgilendirmek için hazırlanmıştır. Metinde "bot", bu metni `/kvkk` komutuyla gösteren botların her biridir; hepsinin veri sorumlusu aynıdır.  
-Güncelleme: 25.12.2026 • Sürüm 6
+Güncelleme: 25.12.2026 • Sürüm 7
 
 ## 1. Veri sorumlusu
 Kıvanç Yılmaz  
@@ -44,7 +44,7 @@ Sunucu adı dışındaki veriler yalnız geçici bellekte tutulur, dosyaya yazı
 - Mesaj bildirimleri, etikete bakıldıktan hemen sonra atılır.
 - Micup'ta seçtiğin dil, yanıt verilince bırakılır. Müziği başlatanın dili, kimin olduğu yazılmadan sunucu adına bellekte durur.
 - Oylar, oylama bitince ya da şarkı değişince silinir.
-- Sunucu adı, destek sunucusundaki kapalı log kanalında 30 gün tutulur; ardından günde bir yapılan temizlikte, bot kapalıysa ilk açılışında silinir.
+- Sunucu adı, destek sunucusundaki kapalı log kanalında 30 gün tutulur; ardından günde bir yapılan temizlikte, bot kapalıysa ilk açılışında silinir. Son 300 ekleme ve çıkarma, yalnız ekibin botun çalıştığı bilgisayarda açabildiği yönetim ekranı için geçici bellekte de durur ve bot kapanınca silinir.
 - Arama metni 10 dakika, komut sınırı kaydı en çok 10 saniye tutulur.
 
 ## 4. Kimlere, ne için aktarılır?
