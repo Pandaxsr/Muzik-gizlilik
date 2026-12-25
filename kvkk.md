@@ -1,7 +1,7 @@
 # KVKK Aydınlatma Metni
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi gereği, Muzik botunun ve aynı ekibin aynı yazılımla çalıştırdığı diğer müzik botlarının bulunduğu sunuculardaki Micup kullanıcılarını bilgilendirmek için hazırlanmıştır. Metinde "bot", bu metni `/kvkk` komutuyla gösteren botların her biridir; hepsinin veri sorumlusu aynıdır.  
-Güncelleme: 25.12.2026 • Sürüm 7
+Güncelleme: 25.12.2026 • Sürüm 8
 
 ## 1. Veri sorumlusu
 Kıvanç Yılmaz  
@@ -34,10 +34,14 @@ Hukuki sebep: Meşru menfaat (m. 5/2-f). Menfaat, etiketlenen botun yanıt vereb
 Amaç: Botun nerede kullanıldığını izlemek, arızayı ve kötüye kullanımı fark etmek.  
 Hukuki sebep: Meşru menfaat (m. 5/2-f).
 
+**E-postayla başvuranın adı, e-posta adresi, Micup kullanıcı kimliği ve yazdıkları**  
+Amaç: Başvuruyu yanıtlamak, gerektiğinde yanıtlandığını gösterebilmek.  
+Hukuki sebep: Veri sorumlusunun hukuki yükümlülüğü (m. 5/2-ç) ve bir hakkın korunması için zorunlu olması (m. 5/2-e).
+
 Açık rızaya dayanan bir işlem yoktur. Özel nitelikli kişisel veri istenmez. Ses dinlenmez ve kaydedilmez. Mesaj içeriğine yalnız bot etiketlendiğinde, etiketi bulmak için otomatik olarak bakılır.
 
 ## 3. Saklama süresi
-Sunucu adı dışındaki veriler yalnız geçici bellekte tutulur, dosyaya yazılmaz ve bot kapanınca silinir. Her bot verileri ayrı tutar, diğer botlara vermez. Süreler:
+Sunucu adı ve başvuru e-postaları dışındaki veriler yalnız geçici bellekte tutulur, dosyaya yazılmaz ve bot kapanınca silinir. Her bot verileri ayrı tutar, diğer botlara vermez. Süreler:
 
 - Ad, avatar ve ses kanalı durumu, ses kanalından çıktıktan sonra en geç 10 dakikada silinir.
 - Şarkı istekleri, isteyenin kimliği, adı ve avatarıyla birlikte müzik bitince ya da durdurulunca silinir. 7/24 çalan radyoda bu süre uzayabilir; `/verilerim` ile hemen silebilirsin.
@@ -46,17 +50,19 @@ Sunucu adı dışındaki veriler yalnız geçici bellekte tutulur, dosyaya yazı
 - Oylar, oylama bitince ya da şarkı değişince silinir.
 - Sunucu adı, destek sunucusundaki kapalı log kanalında 30 gün tutulur; ardından günde bir yapılan temizlikte, bot kapalıysa ilk açılışında silinir. Son 300 ekleme ve çıkarma, yalnız ekibin botun çalıştığı bilgisayarda açabildiği yönetim ekranı için geçici bellekte de durur ve bot kapanınca silinir.
 - Arama metni 10 dakika, komut sınırı kaydı en çok 10 saniye tutulur.
+- Başvuru e-postaları ve yanıtları, başvuru sonuçlandıktan 3 yıl sonra silinir.
 
 ## 4. Kimlere, ne için aktarılır?
 - **Micup'a:** Yanıtları ve çalan şarkıyı isteyenin kimliğini kanalda göstermek, sunucu adını yalnız ekibin gördüğü kapalı log kanalına yazmak için. Micup'ın sunucuları yurt dışında olabilir.
 - **YouTube'a (Google, yurt dışı):** Şarkıyı bulmak ve çalmak için arama metni ya da video bağlantısı. Kullanıcı kimliği, ad ve IP adresi aktarılmaz.
 - **Spotify'a (yurt dışı):** Yalnız Spotify desteği açıksa, bağlantıdaki şarkı ya da liste kimliği. Kullanıcı kimliği aktarılmaz.
+- **Gmail'e (Google, yurt dışı):** Bize e-posta yazarsan adın, adresin ve yazdıkların, e-posta hizmetimiz Gmail olduğu için.
 - **Yetkili kamu kurumlarına:** Yalnız kanunun zorunlu kıldığı durumda.
 
 Aramaya yazdığın metin YouTube'a olduğu gibi gider; kişisel bilgi yazma. Veriler başka kimseye verilmez ve satılmaz.
 
 ## 5. Toplama yöntemi
-Veriler, Micup'ın bot bağlantısı üzerinden tamamen otomatik yolla alınır: komut yazdığında, butona ya da menüye bastığında, botun bulunduğu sunucuda ses kanalı durumun değiştiğinde ve botun görebildiği bir kanalda mesaj yazıldığında, düzenlendiğinde ya da silindiğinde. Sunucu adı, bot sunucuya eklenince ya da çıkarılınca gelir.
+Botun kullandığı veriler, Micup'ın bot bağlantısı üzerinden tamamen otomatik yolla alınır: komut yazdığında, butona ya da menüye bastığında, botun bulunduğu sunucuda ses kanalı durumun değiştiğinde ve botun görebildiği bir kanalda mesaj yazıldığında, düzenlendiğinde ya da silindiğinde. Sunucu adı, bot sunucuya eklenince ya da çıkarılınca gelir. Başvuru bilgileri ise senin gönderdiğin e-postadan alınır.
 
 ## 6. Hakların (KVKK m. 11)
 Veri sorumlusuna başvurarak:

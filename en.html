@@ -40,10 +40,10 @@ code { background: var(--kod); border-radius: 4px; padding: .1em .35em; font-siz
 <article id="gizlilik">
 <h1>Privacy Policy</h1>
 <p>Muzik is a music bot for Micup. The same team may run other music bots with different names on the same software. This text applies to every bot that shows it with <code>/privacy</code>, and explains which information the bot uses, why, and when it is deleted.<br>
-Effective: 25 December 2026 • Version 7</p>
+Effective: 25 December 2026 • Version 8</p>
 <p><strong>In short</strong></p>
 <ul>
-<li>Nothing about you is written to a file or a database.</li>
+<li>The bot writes nothing about you to a file or a database.</li>
 <li>The bot receives the content of your message only when you mention it, and does not keep it. It does not listen to anyone in voice channels and records nothing.</li>
 <li>Your information is not sold or used for advertising or profiling.</li>
 <li>Use <code>/my-data</code> to see and delete your information.</li>
@@ -66,7 +66,7 @@ Effective: 25 December 2026 • Version 7</p>
 <li>If 24/7 is on: the voice channel ID, the chosen radio and the text channel ID</li>
 </ul>
 <p>Each bot keeps its own records. The 24/7 record is deleted when 24/7 is turned off. The chosen language is kept while the bot is in the server. Both are deleted when the bot is removed from the server. If a file gets damaged, the backup made of it is deleted the first time the bot starts after 30 days.</p>
-<p><strong>Technical logs:</strong> These contain error codes, the name of a command that ended in an error, audio quality measurements, daily totals, and the name and time of each command used. Who used a command or in which server, user names, user IDs, search text and the songs played are not logged.</p>
+<p><strong>Technical logs:</strong> These contain error codes and where in the code the error occurred, the name of a command that ended in an error, audio quality measurements, daily totals, and the name and time of each command used. Who used a command or in which server, user names, user IDs, search text and the songs played are not logged.</p>
 <p>When the bot is added to or removed from a server, <strong>the server's name</strong> is also logged. These logs are kept in closed channels of Muzik's support server on Micup, visible only to the team. Recent entries are also kept in the bot's temporary memory and shown to the team in an admin screen that opens only on the computer the bot runs on.</p>
 <h2 id="gizlilik-3">3. When is it deleted?</h2>
 <ul>
@@ -78,6 +78,7 @@ Effective: 25 December 2026 • Version 7</p>
 <li><strong>Server name and entries in the log channels:</strong> After 30 days, in a cleanup that runs once a day. If the bot is off at that time, they are deleted when it next starts.</li>
 <li><strong>Entries in the admin screen:</strong> When the bot shuts down. At most the last 300 entries of each kind are kept.</li>
 <li><strong>The record that limits rapid commands:</strong> After 10 seconds at most</li>
+<li><strong>Emails you send us:</strong> 3 years after your request is concluded</li>
 </ul>
 <h2 id="gizlilik-4">4. What is visible in the channel</h2>
 <p>The message for the current song shows who requested it. That message is deleted when the song changes, and the requester is removed from it when the music ends. If the bot shuts down unexpectedly, the last message may remain.</p>
@@ -88,6 +89,7 @@ Effective: 25 December 2026 • Version 7</p>
 <li><strong>YouTube (Google):</strong> Receives the search text or video link, but not who you are or your IP address. <a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
 <li><strong>Spotify:</strong> Only if Spotify support is on, receives the song or list ID in the Spotify link you typed, but not who you are.</li>
 <li><strong>Radio streams:</strong> See only the bot's own connection.</li>
+<li><strong>Gmail (Google):</strong> If you email us, your name, address and message are kept in Gmail. They are used only to answer your request and to be able to show that we did.</li>
 </ul>
 <p>How song images and links are opened depends on Micup and the site you visit. Do not type personal information into the search box; the text goes to YouTube exactly as written.</p>
 <h2 id="gizlilik-6">6. Your choices and rights</h2>
@@ -102,7 +104,7 @@ Contact: pandalathspell@gmail.com</p>
 <article id="kvkk">
 <h1>Privacy Notice (KVKK)</h1>
 <p>This notice informs Micup users in servers where the Muzik bot, or another music bot run by the same team on the same software, is present, as required by Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK). &quot;The bot&quot; means each bot that shows this notice with <code>/kvkk</code>; the data controller is the same for all of them. If the two versions differ, the Turkish text applies.<br>
-Updated: 25 December 2026 • Version 7</p>
+Updated: 25 December 2026 • Version 8</p>
 <h2 id="kvkk-1">1. Data controller</h2>
 <p>Kıvanç Yılmaz<br>
 Contact for requests: pandalathspell@gmail.com</p>
@@ -126,9 +128,12 @@ Legal ground: Legitimate interests (Art. 5/2-f). The interest is that a bot that
 <p><strong>Name of a server the bot is added to or removed from (may be personal data if it contains a person's name)</strong><br>
 Purpose: To follow where the bot is used and notice faults and misuse.<br>
 Legal ground: Legitimate interests (Art. 5/2-f).</p>
+<p><strong>Name, email address, Micup user ID and message of a person who applies by email</strong><br>
+Purpose: To answer the request and, when needed, show that it was answered.<br>
+Legal ground: Legal obligation of the data controller (Art. 5/2-ç) and necessity for the protection of a right (Art. 5/2-e).</p>
 <p>No processing relies on explicit consent. No special categories of personal data are requested. Voice is not listened to or recorded. Message content is checked automatically, only when the bot is mentioned, to find the mention.</p>
 <h2 id="kvkk-3">3. Retention</h2>
-<p>Data other than the server name is kept only in temporary memory, is never written to a file and is deleted when the bot shuts down. Each bot keeps its data separately and does not pass it to the others. Periods:</p>
+<p>Data other than the server name and request emails is kept only in temporary memory, is never written to a file and is deleted when the bot shuts down. Each bot keeps its data separately and does not pass it to the others. Periods:</p>
 <ul>
 <li>Name, avatar and voice channel status are deleted within 10 minutes after you leave voice.</li>
 <li>Song requests are deleted, together with the requester's ID, name and avatar, when the music ends or is stopped. This can take longer with a 24/7 radio; use <code>/my-data</code> to delete them right away.</li>
@@ -137,17 +142,19 @@ Legal ground: Legitimate interests (Art. 5/2-f).</p>
 <li>Votes are deleted when the vote ends or the song changes.</li>
 <li>The server name is kept for 30 days in a closed log channel of the support server, then deleted in a cleanup that runs once a day, or when the bot next starts if it was off. The last 300 additions and removals are also kept in temporary memory for an admin screen that only the team can open, on the computer the bot runs on; they are deleted when the bot shuts down.</li>
 <li>Search text is kept for 10 minutes, and the command limit record for at most 10 seconds.</li>
+<li>Request emails and the replies to them are deleted 3 years after the request is concluded.</li>
 </ul>
 <h2 id="kvkk-4">4. Who receives data, and why?</h2>
 <ul>
 <li><strong>Micup:</strong> To show replies and the ID of the person who requested the current song, and to write the server name to a closed log channel visible only to the team. Micup's servers may be outside Türkiye.</li>
 <li><strong>YouTube (Google, outside Türkiye):</strong> The search text or video link, to find and play the song. Your user ID, name and IP address are not sent.</li>
 <li><strong>Spotify (outside Türkiye):</strong> Only if Spotify support is on, the song or list ID in the link. Your user ID is not sent.</li>
+<li><strong>Gmail (Google, outside Türkiye):</strong> If you email us, your name, address and message, because Gmail is our email service.</li>
 <li><strong>Authorised public bodies:</strong> Only when the law requires it.</li>
 </ul>
 <p>The text you search for goes to YouTube exactly as written; do not include personal information. Data is not given or sold to anyone else.</p>
 <h2 id="kvkk-5">5. Collection method</h2>
-<p>Data is collected fully automatically through Micup's bot connection: when you use a command, press a button or menu, when your voice channel status changes in a server where the bot is present, or when a message is written, edited or deleted in a channel the bot can see. The server name arrives when the bot is added to or removed from a server.</p>
+<p>The data the bot uses is collected fully automatically through Micup's bot connection: when you use a command, press a button or menu, when your voice channel status changes in a server where the bot is present, or when a message is written, edited or deleted in a channel the bot can see. The server name arrives when the bot is added to or removed from a server. Request details come from the email you send.</p>
 <h2 id="kvkk-6">6. Your rights (KVKK Art. 11)</h2>
 <p>By applying to the data controller, you can:</p>
 <ul>

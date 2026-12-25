@@ -1,11 +1,11 @@
 # Privacy Policy
 
 Muzik is a music bot for Micup. The same team may run other music bots with different names on the same software. This text applies to every bot that shows it with `/privacy`, and explains which information the bot uses, why, and when it is deleted.  
-Effective: 25 December 2026 • Version 7
+Effective: 25 December 2026 • Version 8
 
 **In short**
 
-- Nothing about you is written to a file or a database.
+- The bot writes nothing about you to a file or a database.
 - The bot receives the content of your message only when you mention it, and does not keep it. It does not listen to anyone in voice channels and records nothing.
 - Your information is not sold or used for advertising or profiling.
 - Use `/my-data` to see and delete your information.
@@ -29,7 +29,7 @@ Only server settings are written to files, never information about people.
 
 Each bot keeps its own records. The 24/7 record is deleted when 24/7 is turned off. The chosen language is kept while the bot is in the server. Both are deleted when the bot is removed from the server. If a file gets damaged, the backup made of it is deleted the first time the bot starts after 30 days.
 
-**Technical logs:** These contain error codes, the name of a command that ended in an error, audio quality measurements, daily totals, and the name and time of each command used. Who used a command or in which server, user names, user IDs, search text and the songs played are not logged.
+**Technical logs:** These contain error codes and where in the code the error occurred, the name of a command that ended in an error, audio quality measurements, daily totals, and the name and time of each command used. Who used a command or in which server, user names, user IDs, search text and the songs played are not logged.
 
 When the bot is added to or removed from a server, **the server's name** is also logged. These logs are kept in closed channels of Muzik's support server on Micup, visible only to the team. Recent entries are also kept in the bot's temporary memory and shown to the team in an admin screen that opens only on the computer the bot runs on.
 
@@ -42,6 +42,7 @@ When the bot is added to or removed from a server, **the server's name** is also
 - **Server name and entries in the log channels:** After 30 days, in a cleanup that runs once a day. If the bot is off at that time, they are deleted when it next starts.
 - **Entries in the admin screen:** When the bot shuts down. At most the last 300 entries of each kind are kept.
 - **The record that limits rapid commands:** After 10 seconds at most
+- **Emails you send us:** 3 years after your request is concluded
 
 ## 4. What is visible in the channel
 The message for the current song shows who requested it. That message is deleted when the song changes, and the requester is removed from it when the music ends. If the bot shuts down unexpectedly, the last message may remain.
@@ -53,6 +54,7 @@ Replies such as "added to the queue" stay in the channel, and Micup shows who us
 - **YouTube (Google):** Receives the search text or video link, but not who you are or your IP address. [Google Privacy Policy](https://policies.google.com/privacy)
 - **Spotify:** Only if Spotify support is on, receives the song or list ID in the Spotify link you typed, but not who you are.
 - **Radio streams:** See only the bot's own connection.
+- **Gmail (Google):** If you email us, your name, address and message are kept in Gmail. They are used only to answer your request and to be able to show that we did.
 
 How song images and links are opened depends on Micup and the site you visit. Do not type personal information into the search box; the text goes to YouTube exactly as written.
 

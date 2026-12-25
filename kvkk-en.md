@@ -1,7 +1,7 @@
 # Privacy Notice (KVKK)
 
 This notice informs Micup users in servers where the Muzik bot, or another music bot run by the same team on the same software, is present, as required by Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK). "The bot" means each bot that shows this notice with `/kvkk`; the data controller is the same for all of them. If the two versions differ, the Turkish text applies.  
-Updated: 25 December 2026 • Version 7
+Updated: 25 December 2026 • Version 8
 
 ## 1. Data controller
 Kıvanç Yılmaz  
@@ -34,10 +34,14 @@ Legal ground: Legitimate interests (Art. 5/2-f). The interest is that a bot that
 Purpose: To follow where the bot is used and notice faults and misuse.  
 Legal ground: Legitimate interests (Art. 5/2-f).
 
+**Name, email address, Micup user ID and message of a person who applies by email**  
+Purpose: To answer the request and, when needed, show that it was answered.  
+Legal ground: Legal obligation of the data controller (Art. 5/2-ç) and necessity for the protection of a right (Art. 5/2-e).
+
 No processing relies on explicit consent. No special categories of personal data are requested. Voice is not listened to or recorded. Message content is checked automatically, only when the bot is mentioned, to find the mention.
 
 ## 3. Retention
-Data other than the server name is kept only in temporary memory, is never written to a file and is deleted when the bot shuts down. Each bot keeps its data separately and does not pass it to the others. Periods:
+Data other than the server name and request emails is kept only in temporary memory, is never written to a file and is deleted when the bot shuts down. Each bot keeps its data separately and does not pass it to the others. Periods:
 
 - Name, avatar and voice channel status are deleted within 10 minutes after you leave voice.
 - Song requests are deleted, together with the requester's ID, name and avatar, when the music ends or is stopped. This can take longer with a 24/7 radio; use `/my-data` to delete them right away.
@@ -46,17 +50,19 @@ Data other than the server name is kept only in temporary memory, is never writt
 - Votes are deleted when the vote ends or the song changes.
 - The server name is kept for 30 days in a closed log channel of the support server, then deleted in a cleanup that runs once a day, or when the bot next starts if it was off. The last 300 additions and removals are also kept in temporary memory for an admin screen that only the team can open, on the computer the bot runs on; they are deleted when the bot shuts down.
 - Search text is kept for 10 minutes, and the command limit record for at most 10 seconds.
+- Request emails and the replies to them are deleted 3 years after the request is concluded.
 
 ## 4. Who receives data, and why?
 - **Micup:** To show replies and the ID of the person who requested the current song, and to write the server name to a closed log channel visible only to the team. Micup's servers may be outside Türkiye.
 - **YouTube (Google, outside Türkiye):** The search text or video link, to find and play the song. Your user ID, name and IP address are not sent.
 - **Spotify (outside Türkiye):** Only if Spotify support is on, the song or list ID in the link. Your user ID is not sent.
+- **Gmail (Google, outside Türkiye):** If you email us, your name, address and message, because Gmail is our email service.
 - **Authorised public bodies:** Only when the law requires it.
 
 The text you search for goes to YouTube exactly as written; do not include personal information. Data is not given or sold to anyone else.
 
 ## 5. Collection method
-Data is collected fully automatically through Micup's bot connection: when you use a command, press a button or menu, when your voice channel status changes in a server where the bot is present, or when a message is written, edited or deleted in a channel the bot can see. The server name arrives when the bot is added to or removed from a server.
+The data the bot uses is collected fully automatically through Micup's bot connection: when you use a command, press a button or menu, when your voice channel status changes in a server where the bot is present, or when a message is written, edited or deleted in a channel the bot can see. The server name arrives when the bot is added to or removed from a server. Request details come from the email you send.
 
 ## 6. Your rights (KVKK Art. 11)
 By applying to the data controller, you can:

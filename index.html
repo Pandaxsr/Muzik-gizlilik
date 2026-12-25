@@ -40,10 +40,10 @@ code { background: var(--kod); border-radius: 4px; padding: .1em .35em; font-siz
 <article id="gizlilik">
 <h1>Gizlilik Politikası</h1>
 <p>Muzik, Micup için bir müzik botudur. Aynı ekip, aynı yazılımla başka adlı müzik botları da çalıştırabilir. Bu metin, <code>/gizlilik</code> komutuyla bunu gösteren her bot için geçerlidir ve botun hangi bilgileri neden kullandığını, ne zaman sildiğini anlatır.<br>
-Yürürlük: 25.12.2026 • Sürüm 7</p>
+Yürürlük: 25.12.2026 • Sürüm 8</p>
 <p><strong>Kısaca</strong></p>
 <ul>
-<li>Seninle ilgili hiçbir bilgi dosyaya ya da veritabanına yazılmaz.</li>
+<li>Bot, seninle ilgili hiçbir bilgiyi dosyaya ya da veritabanına yazmaz.</li>
 <li>Bot, mesajının içeriğini yalnız onu etiketlediğinde alır ve saklamaz. Ses kanalında kimseyi dinlemez ve kayıt yapmaz.</li>
 <li>Bilgilerin satılmaz, reklam ya da profil çıkarmak için kullanılmaz.</li>
 <li><code>/verilerim</code> ile bilgilerini görebilir ve silebilirsin.</li>
@@ -66,7 +66,7 @@ Yürürlük: 25.12.2026 • Sürüm 7</p>
 <li>7/24 açıksa ses kanalının kimliği, seçilen radyo ve yazı kanalının kimliği</li>
 </ul>
 <p>Her bot kendi kaydını ayrı tutar. 7/24 kapatılınca kaydı silinir. Seçilen dil, bot sunucuda kaldıkça durur. Bot sunucudan çıkarılınca iki kayıt da silinir. Dosya bozulursa alınan yedek, 30 günü geçince botun ilk açılışında silinir.</p>
-<p><strong>Teknik kayıtlar (log):</strong> Hata kodları, hatayla biten komutun adı, ses kalitesi ölçümleri, günlük toplam sayılar, kullanılan komutların adı ve zamanı yazılır. Komutu kimin ya da hangi sunucuda yazdığı, kullanıcı adı, kullanıcı kimliği, arama metni ve dinlenen şarkılar yazılmaz.</p>
+<p><strong>Teknik kayıtlar (log):</strong> Hata kodları ve hatanın kodda çıktığı yer, hatayla biten komutun adı, ses kalitesi ölçümleri, günlük toplam sayılar, kullanılan komutların adı ve zamanı yazılır. Komutu kimin ya da hangi sunucuda yazdığı, kullanıcı adı, kullanıcı kimliği, arama metni ve dinlenen şarkılar yazılmaz.</p>
 <p>Bot bir sunucuya eklenince ya da çıkarılınca <strong>sunucunun adı</strong> da yazılır. Bu kayıtlar, Muzik'in Micup'taki destek sunucusunda yalnız ekibin gördüğü kapalı kanallarda durur. Son kayıtlar botun geçici belleğinde de tutulur ve yalnız botun çalıştığı bilgisayarda açılan yönetim ekranında ekibe gösterilir.</p>
 <h2 id="gizlilik-3">3. Ne zaman silinir?</h2>
 <ul>
@@ -78,6 +78,7 @@ Yürürlük: 25.12.2026 • Sürüm 7</p>
 <li><strong>Sunucu adı ve log kanallarındaki kayıtlar:</strong> 30 gün sonra, günde bir yapılan temizlikte. Bot o sırada kapalıysa ilk açılışında silinir.</li>
 <li><strong>Yönetim ekranındaki kayıtlar:</strong> Bot kapanınca. Her türden en çok son 300 kayıt tutulur.</li>
 <li><strong>Art arda komut yazmayı sınırlayan kayıt:</strong> En çok 10 saniye sonra</li>
+<li><strong>Bize yazdığın e-postalar:</strong> Talebin sonuçlandıktan 3 yıl sonra</li>
 </ul>
 <h2 id="gizlilik-4">4. Kanalda görünenler</h2>
 <p>Çalan şarkının mesajında şarkıyı isteyen kişi görünür. Şarkı değişince bu mesaj silinir, müzik bitince isteyenin adı kaldırılır. Bot beklenmedik biçimde kapanırsa son mesaj kanalda kalabilir.</p>
@@ -88,6 +89,7 @@ Yürürlük: 25.12.2026 • Sürüm 7</p>
 <li><strong>YouTube (Google):</strong> Arama metni ya da video bağlantısı gider. Kim olduğun ve IP adresin gitmez. <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></li>
 <li><strong>Spotify:</strong> Yalnız Spotify desteği açıksa, yazdığın Spotify bağlantısındaki şarkı ya da liste kimliği gider. Kim olduğun gitmez.</li>
 <li><strong>Radyo yayınları:</strong> Yalnız botun kendi bağlantısını görür.</li>
+<li><strong>Gmail (Google):</strong> Bize e-posta yazarsan adın, adresin ve yazdıkların Gmail'de durur. Bu bilgiler yalnız talebini yanıtlamak ve yanıtladığımızı gösterebilmek için kullanılır.</li>
 </ul>
 <p>Şarkı görselleri ve bağlantılarının nasıl açıldığı Micup'a ve gittiğin siteye bağlıdır. Arama kutusuna kişisel bilgi yazma; yazdığın metin YouTube'a olduğu gibi gider.</p>
 <h2 id="gizlilik-6">6. Seçimlerin ve hakların</h2>
@@ -102,7 +104,7 @@ Sorumlu: Kıvanç Yılmaz<br>
 <article id="kvkk">
 <h1>KVKK Aydınlatma Metni</h1>
 <p>Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi gereği, Muzik botunun ve aynı ekibin aynı yazılımla çalıştırdığı diğer müzik botlarının bulunduğu sunuculardaki Micup kullanıcılarını bilgilendirmek için hazırlanmıştır. Metinde &quot;bot&quot;, bu metni <code>/kvkk</code> komutuyla gösteren botların her biridir; hepsinin veri sorumlusu aynıdır.<br>
-Güncelleme: 25.12.2026 • Sürüm 7</p>
+Güncelleme: 25.12.2026 • Sürüm 8</p>
 <h2 id="kvkk-1">1. Veri sorumlusu</h2>
 <p>Kıvanç Yılmaz<br>
 Başvuru adresi: pandalathspell@gmail.com</p>
@@ -126,9 +128,12 @@ Hukuki sebep: Meşru menfaat (m. 5/2-f). Menfaat, etiketlenen botun yanıt vereb
 <p><strong>Botun eklendiği ya da çıkarıldığı sunucunun adı (içinde bir kişinin adı geçiyorsa kişisel veri olabilir)</strong><br>
 Amaç: Botun nerede kullanıldığını izlemek, arızayı ve kötüye kullanımı fark etmek.<br>
 Hukuki sebep: Meşru menfaat (m. 5/2-f).</p>
+<p><strong>E-postayla başvuranın adı, e-posta adresi, Micup kullanıcı kimliği ve yazdıkları</strong><br>
+Amaç: Başvuruyu yanıtlamak, gerektiğinde yanıtlandığını gösterebilmek.<br>
+Hukuki sebep: Veri sorumlusunun hukuki yükümlülüğü (m. 5/2-ç) ve bir hakkın korunması için zorunlu olması (m. 5/2-e).</p>
 <p>Açık rızaya dayanan bir işlem yoktur. Özel nitelikli kişisel veri istenmez. Ses dinlenmez ve kaydedilmez. Mesaj içeriğine yalnız bot etiketlendiğinde, etiketi bulmak için otomatik olarak bakılır.</p>
 <h2 id="kvkk-3">3. Saklama süresi</h2>
-<p>Sunucu adı dışındaki veriler yalnız geçici bellekte tutulur, dosyaya yazılmaz ve bot kapanınca silinir. Her bot verileri ayrı tutar, diğer botlara vermez. Süreler:</p>
+<p>Sunucu adı ve başvuru e-postaları dışındaki veriler yalnız geçici bellekte tutulur, dosyaya yazılmaz ve bot kapanınca silinir. Her bot verileri ayrı tutar, diğer botlara vermez. Süreler:</p>
 <ul>
 <li>Ad, avatar ve ses kanalı durumu, ses kanalından çıktıktan sonra en geç 10 dakikada silinir.</li>
 <li>Şarkı istekleri, isteyenin kimliği, adı ve avatarıyla birlikte müzik bitince ya da durdurulunca silinir. 7/24 çalan radyoda bu süre uzayabilir; <code>/verilerim</code> ile hemen silebilirsin.</li>
@@ -137,17 +142,19 @@ Hukuki sebep: Meşru menfaat (m. 5/2-f).</p>
 <li>Oylar, oylama bitince ya da şarkı değişince silinir.</li>
 <li>Sunucu adı, destek sunucusundaki kapalı log kanalında 30 gün tutulur; ardından günde bir yapılan temizlikte, bot kapalıysa ilk açılışında silinir. Son 300 ekleme ve çıkarma, yalnız ekibin botun çalıştığı bilgisayarda açabildiği yönetim ekranı için geçici bellekte de durur ve bot kapanınca silinir.</li>
 <li>Arama metni 10 dakika, komut sınırı kaydı en çok 10 saniye tutulur.</li>
+<li>Başvuru e-postaları ve yanıtları, başvuru sonuçlandıktan 3 yıl sonra silinir.</li>
 </ul>
 <h2 id="kvkk-4">4. Kimlere, ne için aktarılır?</h2>
 <ul>
 <li><strong>Micup'a:</strong> Yanıtları ve çalan şarkıyı isteyenin kimliğini kanalda göstermek, sunucu adını yalnız ekibin gördüğü kapalı log kanalına yazmak için. Micup'ın sunucuları yurt dışında olabilir.</li>
 <li><strong>YouTube'a (Google, yurt dışı):</strong> Şarkıyı bulmak ve çalmak için arama metni ya da video bağlantısı. Kullanıcı kimliği, ad ve IP adresi aktarılmaz.</li>
 <li><strong>Spotify'a (yurt dışı):</strong> Yalnız Spotify desteği açıksa, bağlantıdaki şarkı ya da liste kimliği. Kullanıcı kimliği aktarılmaz.</li>
+<li><strong>Gmail'e (Google, yurt dışı):</strong> Bize e-posta yazarsan adın, adresin ve yazdıkların, e-posta hizmetimiz Gmail olduğu için.</li>
 <li><strong>Yetkili kamu kurumlarına:</strong> Yalnız kanunun zorunlu kıldığı durumda.</li>
 </ul>
 <p>Aramaya yazdığın metin YouTube'a olduğu gibi gider; kişisel bilgi yazma. Veriler başka kimseye verilmez ve satılmaz.</p>
 <h2 id="kvkk-5">5. Toplama yöntemi</h2>
-<p>Veriler, Micup'ın bot bağlantısı üzerinden tamamen otomatik yolla alınır: komut yazdığında, butona ya da menüye bastığında, botun bulunduğu sunucuda ses kanalı durumun değiştiğinde ve botun görebildiği bir kanalda mesaj yazıldığında, düzenlendiğinde ya da silindiğinde. Sunucu adı, bot sunucuya eklenince ya da çıkarılınca gelir.</p>
+<p>Botun kullandığı veriler, Micup'ın bot bağlantısı üzerinden tamamen otomatik yolla alınır: komut yazdığında, butona ya da menüye bastığında, botun bulunduğu sunucuda ses kanalı durumun değiştiğinde ve botun görebildiği bir kanalda mesaj yazıldığında, düzenlendiğinde ya da silindiğinde. Sunucu adı, bot sunucuya eklenince ya da çıkarılınca gelir. Başvuru bilgileri ise senin gönderdiğin e-postadan alınır.</p>
 <h2 id="kvkk-6">6. Hakların (KVKK m. 11)</h2>
 <p>Veri sorumlusuna başvurarak:</p>
 <ul>

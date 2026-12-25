@@ -1,11 +1,11 @@
 # Gizlilik Politikası
 
 Muzik, Micup için bir müzik botudur. Aynı ekip, aynı yazılımla başka adlı müzik botları da çalıştırabilir. Bu metin, `/gizlilik` komutuyla bunu gösteren her bot için geçerlidir ve botun hangi bilgileri neden kullandığını, ne zaman sildiğini anlatır.  
-Yürürlük: 25.12.2026 • Sürüm 7
+Yürürlük: 25.12.2026 • Sürüm 8
 
 **Kısaca**
 
-- Seninle ilgili hiçbir bilgi dosyaya ya da veritabanına yazılmaz.
+- Bot, seninle ilgili hiçbir bilgiyi dosyaya ya da veritabanına yazmaz.
 - Bot, mesajının içeriğini yalnız onu etiketlediğinde alır ve saklamaz. Ses kanalında kimseyi dinlemez ve kayıt yapmaz.
 - Bilgilerin satılmaz, reklam ya da profil çıkarmak için kullanılmaz.
 - `/verilerim` ile bilgilerini görebilir ve silebilirsin.
@@ -29,7 +29,7 @@ Dosyaya yalnız sunucunun ayarları yazılır; kişi bilgisi yazılmaz.
 
 Her bot kendi kaydını ayrı tutar. 7/24 kapatılınca kaydı silinir. Seçilen dil, bot sunucuda kaldıkça durur. Bot sunucudan çıkarılınca iki kayıt da silinir. Dosya bozulursa alınan yedek, 30 günü geçince botun ilk açılışında silinir.
 
-**Teknik kayıtlar (log):** Hata kodları, hatayla biten komutun adı, ses kalitesi ölçümleri, günlük toplam sayılar, kullanılan komutların adı ve zamanı yazılır. Komutu kimin ya da hangi sunucuda yazdığı, kullanıcı adı, kullanıcı kimliği, arama metni ve dinlenen şarkılar yazılmaz.
+**Teknik kayıtlar (log):** Hata kodları ve hatanın kodda çıktığı yer, hatayla biten komutun adı, ses kalitesi ölçümleri, günlük toplam sayılar, kullanılan komutların adı ve zamanı yazılır. Komutu kimin ya da hangi sunucuda yazdığı, kullanıcı adı, kullanıcı kimliği, arama metni ve dinlenen şarkılar yazılmaz.
 
 Bot bir sunucuya eklenince ya da çıkarılınca **sunucunun adı** da yazılır. Bu kayıtlar, Muzik'in Micup'taki destek sunucusunda yalnız ekibin gördüğü kapalı kanallarda durur. Son kayıtlar botun geçici belleğinde de tutulur ve yalnız botun çalıştığı bilgisayarda açılan yönetim ekranında ekibe gösterilir.
 
@@ -42,6 +42,7 @@ Bot bir sunucuya eklenince ya da çıkarılınca **sunucunun adı** da yazılır
 - **Sunucu adı ve log kanallarındaki kayıtlar:** 30 gün sonra, günde bir yapılan temizlikte. Bot o sırada kapalıysa ilk açılışında silinir.
 - **Yönetim ekranındaki kayıtlar:** Bot kapanınca. Her türden en çok son 300 kayıt tutulur.
 - **Art arda komut yazmayı sınırlayan kayıt:** En çok 10 saniye sonra
+- **Bize yazdığın e-postalar:** Talebin sonuçlandıktan 3 yıl sonra
 
 ## 4. Kanalda görünenler
 Çalan şarkının mesajında şarkıyı isteyen kişi görünür. Şarkı değişince bu mesaj silinir, müzik bitince isteyenin adı kaldırılır. Bot beklenmedik biçimde kapanırsa son mesaj kanalda kalabilir.
@@ -53,6 +54,7 @@ Bot bir sunucuya eklenince ya da çıkarılınca **sunucunun adı** da yazılır
 - **YouTube (Google):** Arama metni ya da video bağlantısı gider. Kim olduğun ve IP adresin gitmez. [Google Gizlilik Politikası](https://policies.google.com/privacy)
 - **Spotify:** Yalnız Spotify desteği açıksa, yazdığın Spotify bağlantısındaki şarkı ya da liste kimliği gider. Kim olduğun gitmez.
 - **Radyo yayınları:** Yalnız botun kendi bağlantısını görür.
+- **Gmail (Google):** Bize e-posta yazarsan adın, adresin ve yazdıkların Gmail'de durur. Bu bilgiler yalnız talebini yanıtlamak ve yanıtladığımızı gösterebilmek için kullanılır.
 
 Şarkı görselleri ve bağlantılarının nasıl açıldığı Micup'a ve gittiğin siteye bağlıdır. Arama kutusuna kişisel bilgi yazma; yazdığın metin YouTube'a olduğu gibi gider.
 
